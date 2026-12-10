@@ -1,0 +1,91 @@
+# Materials for garden.obj
+
+newmtl grass
+Ka 0.15 0.15 0.15
+Kd 0.2500 0.4300 0.2000
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl path_stone
+Ka 0.15 0.15 0.15
+Kd 0.6200 0.5700 0.4600
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl wood
+Ka 0.15 0.15 0.15
+Kd 0.3400 0.1900 0.0900
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl wood_light
+Ka 0.15 0.15 0.15
+Kd 0.5200 0.3200 0.1600
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl leaf_dark
+Ka 0.15 0.15 0.15
+Kd 0.1200 0.3000 0.1200
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl leaf
+Ka 0.15 0.15 0.15
+Kd 0.2000 0.4200 0.1600
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl leaf_light
+Ka 0.15 0.15 0.15
+Kd 0.3100 0.5000 0.1900
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl soil
+Ka 0.15 0.15 0.15
+Kd 0.2500 0.1600 0.0900
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl flower_red
+Ka 0.15 0.15 0.15
+Kd 0.7500 0.1200 0.1200
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl flower_yellow
+Ka 0.15 0.15 0.15
+Kd 0.9500 0.6800 0.1000
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl flower_purple
+Ka 0.15 0.15 0.15
+Kd 0.4800 0.2200 0.6200
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl flower_center
+Ka 0.15 0.15 0.15
+Kd 0.9500 0.7800 0.2200
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl roof
+Ka 0.15 0.15 0.15
+Kd 0.2500 0.1800 0.1400
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl wall
+Ka 0.15 0.15 0.15
+Kd 0.7200 0.6200 0.4500
+Ks 0.08 0.08 0.08
+Ns 12
+
+newmtl glass
+Ka 0.15 0.15 0.15
+Kd 0.2200 0.4200 0.5200
+Ks 0.08 0.08 0.08
+Ns 12
